@@ -1,0 +1,2 @@
+{"C:\\Users\\Zver\\Documents\\JSLessons\\Lesson17_1\\src\\sum.js": {"path":"C:\\Users\\Zver\\Documents\\JSLessons\\Lesson17_1\\src\\sum.js","statementMap":{"0":{"start":{"line":2,"column":4},"end":{"line":2,"column":17}}},"fnMap":{"0":{"name":"sum","decl":{"start":{"line":1,"column":16},"end":{"line":1,"column":19}},"loc":{"start":{"line":1,"column":26},"end":{"line":3,"column":1}},"line":1}},"branchMap":{},"s":{"0":2},"f":{"0":2},"b":{},"_coverageSchema":"1a1c01bbd47fc00a2c39e90264f33305004495a9","hash":"efeb1ea0c957de5603c0a6f9ba8d4dc082a401b8"}
+}
