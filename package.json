@@ -13,7 +13,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "CommonJS",
+  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/SergeiSN40/Otus_Lesson17_1/issues"
   },
