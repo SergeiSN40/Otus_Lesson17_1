@@ -4,6 +4,6 @@ describe( "sum", () => {
         expect(sum(2, 3)).toEqual(5);
     });
     it("Сумма не правильная", () => {
-        expect(sum(2, 3)).not.toBe(6);
+        expect(sum(2, 3)).not.toBe(5);
     });
 });
